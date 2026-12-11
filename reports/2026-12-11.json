@@ -1,109 +1,109 @@
 {
-  "generated_at": "2026-12-11T00:29:26",
+  "generated_at": "2026-12-11T15:38:30",
   "date": "2026-12-11",
   "market_sentiment": {
     "indices": {
       "S&P 500": {
         "symbol": "^GSPC",
-        "last": 7046.57,
-        "pct_change": -2.91
+        "last": 7071.05,
+        "pct_change": 0.35
       },
       "Nasdaq": {
         "symbol": "^IXIC",
-        "last": 23334.34,
-        "pct_change": -3.03
+        "last": 23471.61,
+        "pct_change": 0.59
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "last": 49148.59,
-        "pct_change": -3.13
+        "last": 49302.25,
+        "pct_change": 0.31
       },
       "Russell 2000": {
         "symbol": "^RUT",
-        "last": 2653.03,
-        "pct_change": -2.99
+        "last": 2651.61,
+        "pct_change": -0.05
       },
       "VIX": {
         "symbol": "^VIX",
-        "last": 26.23,
-        "pct_change": 26.53
+        "last": 25.05,
+        "pct_change": -4.5
       },
       "10Y Treasury Yield": {
         "symbol": "^TNX",
-        "last": 4.93,
-        "pct_change": -0.16
+        "last": 4.86,
+        "pct_change": -1.38
       },
       "US Dollar Index": {
         "symbol": "DX-Y.NYB",
-        "last": 105.7,
-        "pct_change": 1.0
+        "last": 105.41,
+        "pct_change": -0.25
       },
       "Crude Oil WTI": {
         "symbol": "CL=F",
-        "last": 81.05,
-        "pct_change": -1.17
+        "last": 76.28,
+        "pct_change": -6.87
       },
       "Gold": {
         "symbol": "GC=F",
-        "last": 3681.9,
-        "pct_change": -3.15
+        "last": 3716.8,
+        "pct_change": -0.77
       }
     },
     "sectors": {
       "Technology": {
         "symbol": "XLK",
-        "last": 154.2,
-        "pct_change": -4.15
+        "last": 154.82,
+        "pct_change": 0.4
       },
       "Financials": {
         "symbol": "XLF",
-        "last": 54.67,
-        "pct_change": -2.72
+        "last": 54.79,
+        "pct_change": 0.23
       },
       "Energy": {
         "symbol": "XLE",
-        "last": 61.79,
-        "pct_change": -1.64
+        "last": 58.8,
+        "pct_change": -4.84
       },
       "Health Care": {
         "symbol": "XLV",
-        "last": 179.64,
-        "pct_change": -2.27
+        "last": 180.73,
+        "pct_change": 0.61
       },
       "Consumer Discretionary": {
         "symbol": "XLY",
-        "last": 114.36,
-        "pct_change": -2.01
+        "last": 116.39,
+        "pct_change": 1.78
       },
       "Consumer Staples": {
         "symbol": "XLP",
-        "last": 89.91,
-        "pct_change": -1.62
+        "last": 90.29,
+        "pct_change": 0.43
       },
       "Industrials": {
         "symbol": "XLI",
-        "last": 162.46,
-        "pct_change": -3.63
+        "last": 164.33,
+        "pct_change": 1.15
       },
       "Utilities": {
         "symbol": "XLU",
-        "last": 42.88,
-        "pct_change": -1.92
+        "last": 42.68,
+        "pct_change": -0.47
       },
       "Materials": {
         "symbol": "XLB",
-        "last": 49.75,
-        "pct_change": -3.92
+        "last": 50.4,
+        "pct_change": 1.31
       },
       "Real Estate": {
         "symbol": "XLRE",
-        "last": 43.37,
-        "pct_change": -1.88
+        "last": 43.86,
+        "pct_change": 1.13
       },
       "Communication Services": {
         "symbol": "XLC",
-        "last": 109.53,
-        "pct_change": -1.63
+        "last": 110.68,
+        "pct_change": 1.05
       }
     }
   },
@@ -111,90 +111,90 @@
     "indices": {
       "Nikkei 225": {
         "symbol": "^N225",
-        "last": 57856.68,
-        "pct_change": -2.52
+        "last": 59814.04,
+        "pct_change": 0.77
       },
       "TOPIX (ETF代理)": {
         "symbol": "1306.T",
-        "last": 400.2,
-        "pct_change": -1.57
+        "last": 409.8,
+        "pct_change": 0.79
       },
       "USD/JPY": {
         "symbol": "JPY=X",
-        "last": 161.48,
-        "pct_change": 0.24
+        "last": 161.17,
+        "pct_change": 0.05
       }
     }
   },
   "rates": {
     "us": {
-      "effr": 3.89,
-      "target_low": 3.75,
-      "target_high": 4.0,
-      "as_of": "2026-12-09"
+      "effr": 4.14,
+      "target_low": 4.0,
+      "target_high": 4.25,
+      "as_of": "2026-12-10"
     },
     "japan": {
-      "yield": 2.694,
-      "as_of": "2026-12-09",
-      "prev_yield": 2.72
+      "yield": 2.681,
+      "as_of": "2026-12-10",
+      "prev_yield": 2.694
     },
-    "spread_10y": 2.24
+    "spread_10y": 2.18
   },
   "watchlist": {
     "holdings": {
       "Corning (持仓)": {
         "symbol": "GLW",
-        "last": 101.04,
-        "pct_change": -6.88
+        "last": 100.59,
+        "pct_change": -0.45
       }
     },
     "demand_drivers": {
       "Apple": {
         "symbol": "AAPL",
-        "last": 341.43,
-        "pct_change": -3.08
+        "last": 339.67,
+        "pct_change": -0.52
       },
       "Microsoft": {
         "symbol": "MSFT",
-        "last": 441.6,
-        "pct_change": -3.56
+        "last": 439.95,
+        "pct_change": -0.37
       },
       "Amazon": {
         "symbol": "AMZN",
-        "last": 249.89,
-        "pct_change": -2.97
+        "last": 254.56,
+        "pct_change": 1.87
       },
       "Alphabet": {
         "symbol": "GOOGL",
-        "last": 271.98,
-        "pct_change": -3.74
+        "last": 265.66,
+        "pct_change": -2.32
       },
       "Meta": {
         "symbol": "META",
-        "last": 649.34,
-        "pct_change": -0.28
+        "last": 676.84,
+        "pct_change": 4.23
       }
     },
     "peers": {
       "Lumentum": {
         "symbol": "LITE",
-        "last": 552.6,
-        "pct_change": -5.15
+        "last": 559.0,
+        "pct_change": 1.16
       },
       "Coherent": {
         "symbol": "COHR",
-        "last": 239.19,
-        "pct_change": -0.65
+        "last": 249.64,
+        "pct_change": 4.37
       },
       "Amphenol": {
         "symbol": "APH",
-        "last": 73.26,
-        "pct_change": -5.25
+        "last": 73.91,
+        "pct_change": 0.89
       },
       "AGC旭硝子(东京上市)": {
         "symbol": "5201.T",
-        "last": 4853.0,
-        "pct_change": -1.88
+        "last": 4946.0,
+        "pct_change": 0.82
       }
     }
   },
@@ -696,86 +696,86 @@
     ],
     "MarketWatch Top Stories": [
       {
-        "title": "GameStop’s stock drops 13% after the company proposes more than doubling its share count",
-        "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-        "published": "Fri, 11 Dec 2026 00:16:00 GMT"
+        "title": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+        "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 15:30:00 GMT"
       },
       {
-        "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-        "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-        "published": "Thu, 10 Dec 2026 23:32:00 GMT"
+        "title": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+        "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 15:30:00 GMT"
       },
       {
-        "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-        "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-        "published": "Thu, 10 Dec 2026 22:45:00 GMT"
+        "title": "I inherited my dad’s Roth IRA five years ago. When did the clock start for me to empty it?",
+        "link": "https://www.marketwatch.com/story/i-inherited-my-dads-roth-ira-five-years-ago-when-did-the-clock-start-for-me-to-empty-it-9147411a?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 14:55:00 GMT"
       },
       {
-        "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
-        "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
-        "published": "Thu, 10 Dec 2026 22:41:00 GMT"
+        "title": "Trump Media’s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
+        "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 14:46:00 GMT"
       },
       {
-        "title": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-        "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-        "published": "Thu, 10 Dec 2026 22:26:00 GMT"
+        "title": "Your boss is buying lunch. Is it rude to order a $54 lobster salad?",
+        "link": "https://www.marketwatch.com/story/your-boss-is-buying-lunch-is-it-rude-to-order-a-54-lobster-salad-f3842a30?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 14:39:00 GMT"
       },
       {
-        "title": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-        "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-        "published": "Thu, 10 Dec 2026 22:25:00 GMT"
+        "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+        "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 14:30:00 GMT"
       },
       {
-        "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-        "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-        "published": "Thu, 10 Dec 2026 22:15:00 GMT"
+        "title": "Gadi Eisenkot’s rise to power in Israel is sending oil prices tumbling as traders bet on end to Iran war",
+        "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 14:11:00 GMT"
       },
       {
-        "title": "These investors didn’t blink when their retirement accounts fell 30%",
-        "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-        "published": "Thu, 10 Dec 2026 22:13:00 GMT"
+        "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
+        "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+        "published": "Fri, 11 Dec 2026 14:00:00 GMT"
       }
     ],
     "CNBC Top News": [
       {
-        "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-        "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-        "published": "Thu, 10 Dec 2026 22:53:34 GMT"
+        "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+        "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+        "published": "Fri, 11 Dec 2026 15:32:34 GMT"
       },
       {
-        "title": "S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates",
+        "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+        "link": "https://www.cnbc.com/2026/12/11/nvidia-jensen-huang-house-intelligence-gotteheimer-chips.html",
+        "published": "Fri, 11 Dec 2026 14:46:51 GMT"
+      },
+      {
+        "title": "Senate set to take up funding bill, hours before government shutdown deadline",
+        "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "published": "Fri, 11 Dec 2026 14:32:17 GMT"
+      },
+      {
+        "title": "Nasdaq wavers as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
         "link": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-        "published": "Fri, 11 Dec 2026 00:14:21 GMT"
+        "published": "Fri, 11 Dec 2026 15:30:26 GMT"
       },
       {
-        "title": "Nvidia’s China problem: A map through the indictments",
-        "link": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html",
-        "published": "Thu, 10 Dec 2026 17:31:32 GMT"
+        "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+        "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+        "published": "Fri, 11 Dec 2026 15:18:52 GMT"
       },
       {
-        "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-        "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-        "published": "Fri, 11 Dec 2026 00:22:24 GMT"
+        "title": "The S&P 500 just had its worst day of 2026 by one measure. What it means for investors",
+        "link": "https://www.cnbc.com/2026/12/11/sp-500-market-breadth-selloff.html",
+        "published": "Fri, 11 Dec 2026 14:57:39 GMT"
       },
       {
-        "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-        "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-        "published": "Thu, 10 Dec 2026 23:09:59 GMT"
+        "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+        "link": "https://www.cnbc.com/2026/12/11/gadi-eisenkot-israel-prime-minister.html",
+        "published": "Fri, 11 Dec 2026 14:28:19 GMT"
       },
       {
-        "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
-        "link": "https://www.cnbc.com/2026/12/10/hackers-are-getting-bolder-im-buying-more-of-this-cybersecurity-stock.html",
-        "published": "Thu, 10 Dec 2026 19:01:16 GMT"
-      },
-      {
-        "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
-        "link": "https://www.cnbc.com/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu.html",
-        "published": "Thu, 10 Dec 2026 20:49:16 GMT"
-      },
-      {
-        "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
-        "link": "https://www.cnbc.com/2026/12/10/fridays-big-stock-stories-whats-likely-to-move-the-market.html",
-        "published": "Fri, 11 Dec 2026 00:16:09 GMT"
+        "title": "Stocks making the biggest moves Friday: AppLovin, Stitch Fix, RH & more",
+        "link": "https://www.cnbc.com/2026/12/11/stocks-moving-the-most-today-live-updates.html",
+        "published": "Fri, 11 Dec 2026 13:55:48 GMT"
       }
     ]
   }
