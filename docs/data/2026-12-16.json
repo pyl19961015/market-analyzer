@@ -1,109 +1,109 @@
 {
-  "generated_at": "2026-12-16T04:45:39",
+  "generated_at": "2026-12-16T15:46:45",
   "date": "2026-12-16",
   "market_sentiment": {
     "indices": {
       "S&P 500": {
         "symbol": "^GSPC",
-        "last": 6893.46,
-        "pct_change": -1.3
+        "last": 6908.22,
+        "pct_change": 0.21
       },
       "Nasdaq": {
         "symbol": "^IXIC",
-        "last": 23106.43,
-        "pct_change": -0.87
+        "last": 23192.37,
+        "pct_change": 0.37
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "last": 47713.51,
-        "pct_change": -1.62
+        "last": 47651.31,
+        "pct_change": -0.13
       },
       "Russell 2000": {
         "symbol": "^RUT",
-        "last": 2585.55,
-        "pct_change": -1.34
+        "last": 2583.01,
+        "pct_change": -0.1
       },
       "VIX": {
         "symbol": "^VIX",
-        "last": 25.4,
-        "pct_change": 3.21
+        "last": 24.78,
+        "pct_change": -2.44
       },
       "10Y Treasury Yield": {
         "symbol": "^TNX",
-        "last": null,
-        "pct_change": null
+        "last": 4.87,
+        "pct_change": 0.66
       },
       "US Dollar Index": {
         "symbol": "DX-Y.NYB",
-        "last": 106.0,
-        "pct_change": 0.08
+        "last": 106.42,
+        "pct_change": 0.66
       },
       "Crude Oil WTI": {
         "symbol": "CL=F",
-        "last": 76.62,
-        "pct_change": -1.16
+        "last": 77.8,
+        "pct_change": 2.26
       },
       "Gold": {
         "symbol": "GC=F",
-        "last": 3708.8,
-        "pct_change": 0.52
+        "last": 3649.2,
+        "pct_change": -2.38
       }
     },
     "sectors": {
       "Technology": {
         "symbol": "XLK",
-        "last": 153.19,
-        "pct_change": -1.85
+        "last": 154.21,
+        "pct_change": 1.45
       },
       "Financials": {
         "symbol": "XLF",
-        "last": 53.66,
-        "pct_change": -1.2
+        "last": 52.85,
+        "pct_change": 0.09
       },
       "Energy": {
         "symbol": "XLE",
-        "last": 58.28,
-        "pct_change": -0.92
+        "last": 56.92,
+        "pct_change": -0.06
       },
       "Health Care": {
         "symbol": "XLV",
-        "last": 178.4,
-        "pct_change": -0.59
+        "last": 176.23,
+        "pct_change": 0.2
       },
       "Consumer Discretionary": {
         "symbol": "XLY",
-        "last": 115.43,
-        "pct_change": 0.14
+        "last": 112.84,
+        "pct_change": -0.72
       },
       "Consumer Staples": {
         "symbol": "XLP",
-        "last": 89.05,
-        "pct_change": -0.26
+        "last": 87.74,
+        "pct_change": -0.19
       },
       "Industrials": {
         "symbol": "XLI",
-        "last": 162.15,
-        "pct_change": -0.84
+        "last": 158.96,
+        "pct_change": -0.14
       },
       "Utilities": {
         "symbol": "XLU",
-        "last": 42.15,
-        "pct_change": 0.81
+        "last": 41.72,
+        "pct_change": -0.39
       },
       "Materials": {
         "symbol": "XLB",
-        "last": 49.1,
-        "pct_change": -1.52
+        "last": 47.97,
+        "pct_change": -0.07
       },
       "Real Estate": {
         "symbol": "XLRE",
-        "last": 43.54,
-        "pct_change": -0.07
+        "last": 43.43,
+        "pct_change": -0.2
       },
       "Communication Services": {
         "symbol": "XLC",
-        "last": 108.85,
-        "pct_change": -1.92
+        "last": 107.17,
+        "pct_change": -0.78
       }
     }
   },
@@ -111,13 +111,13 @@
     "indices": {
       "Nikkei 225": {
         "symbol": "^N225",
-        "last": 58051.8,
-        "pct_change": -1.08
+        "last": 58198.21,
+        "pct_change": -0.83
       },
       "TOPIX (ETF代理)": {
         "symbol": "1306.T",
-        "last": 394.8,
-        "pct_change": -0.9
+        "last": 398.4,
+        "pct_change": -0.75
       },
       "USD/JPY": {
         "symbol": "JPY=X",
@@ -131,69 +131,70 @@
       "effr": 4.14,
       "target_low": 4.0,
       "target_high": 4.25,
-      "as_of": "2026-12-14"
+      "as_of": "2026-12-15"
     },
     "japan": {
       "yield": 2.621,
       "as_of": "2026-12-15",
       "prev_yield": 2.591
-    }
+    },
+    "spread_10y": 2.25
   },
   "watchlist": {
     "holdings": {
       "Corning (持仓)": {
         "symbol": "GLW",
-        "last": 100.25,
-        "pct_change": -1.6
+        "last": 102.53,
+        "pct_change": 3.39
       }
     },
     "demand_drivers": {
       "Apple": {
         "symbol": "AAPL",
-        "last": 332.67,
-        "pct_change": -1.77
+        "last": 324.55,
+        "pct_change": -0.96
       },
       "Microsoft": {
         "symbol": "MSFT",
-        "last": 428.19,
-        "pct_change": -2.66
+        "last": 419.95,
+        "pct_change": -0.55
       },
       "Amazon": {
         "symbol": "AMZN",
-        "last": 253.28,
-        "pct_change": 0.35
+        "last": 246.58,
+        "pct_change": -1.71
       },
       "Alphabet": {
         "symbol": "GOOGL",
-        "last": 266.59,
-        "pct_change": -0.84
+        "last": 260.33,
+        "pct_change": -0.85
       },
       "Meta": {
         "symbol": "META",
-        "last": 659.14,
-        "pct_change": -4.1
+        "last": 665.56,
+        "pct_change": 1.19
       }
     },
     "peers": {
       "Lumentum": {
         "symbol": "LITE",
-        "last": 575.05,
-        "pct_change": 0.05
+        "last": 605.5,
+        "pct_change": 3.45
       },
       "Coherent": {
         "symbol": "COHR",
-        "last": 252.12,
-        "pct_change": -1.45
+        "last": 251.4,
+        "pct_change": 0.08
       },
       "Amphenol": {
         "symbol": "APH",
-        "last": 72.75,
-        "pct_change": -2.4
+        "last": 71.21,
+        "pct_change": 1.16
       },
       "AGC旭硝子(东京上市)": {
         "symbol": "5201.T",
-        "last": 4864.0,
-        "pct_change": -0.37
+        "last": 4882.0,
+        "pct_change": 0.16
       }
     }
   },
@@ -588,6 +589,12 @@
     ],
     "Speeches": [
       {
+        "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+        "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+        "published": "Wed, 16 Dec 2026 14:00:00 GMT",
+        "summary": "Speech At &quot;Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies&quot; Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York"
+      },
+      {
         "title": "Bowman, Introductory Remarks",
         "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
         "published": "Tue, 15 Dec 2026 12:00:00 GMT",
@@ -628,12 +635,6 @@
         "link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
         "published": "Wed, 18 Nov 2026 18:35:00 GMT",
         "summary": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York"
-      },
-      {
-        "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
-        "link": "https://www.federalreserve.gov/newsevents/speech/waller20261117a.htm",
-        "published": "Tue, 17 Nov 2026 14:10:00 GMT",
-        "summary": "Speech At “Navigating the Future of Banking and Payments,” The Clearing House Annual Conference 2026, New York, New York"
       }
     ],
     "FOMC Press Releases": [
@@ -695,86 +696,86 @@
     ],
     "MarketWatch Top Stories": [
       {
-        "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
-        "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-        "published": "Wed, 16 Dec 2026 02:30:00 GMT"
-      },
-      {
-        "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-        "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-        "published": "Wed, 16 Dec 2026 02:15:00 GMT"
-      },
-      {
-        "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-        "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-        "published": "Wed, 16 Dec 2026 02:00:00 GMT"
-      },
-      {
-        "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-        "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-        "published": "Wed, 16 Dec 2026 01:35:00 GMT"
-      },
-      {
-        "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-        "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-        "published": "Wed, 16 Dec 2026 00:15:00 GMT"
-      },
-      {
-        "title": "Warren Buffett’s will: Radical transparency or TMI?",
-        "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-        "published": "Tue, 15 Dec 2026 22:48:00 GMT"
-      },
-      {
-        "title": "Principal Financial’s 401(k) plans are back online following cybersecurity outage",
-        "link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-        "published": "Tue, 15 Dec 2026 22:30:00 GMT"
+        "title": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+        "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 15:41:00 GMT"
       },
       {
         "title": "Rand Paul’s new proposal: No Social Security for the children of rich people",
         "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-        "published": "Tue, 15 Dec 2026 21:44:00 GMT"
+        "published": "Wed, 16 Dec 2026 15:32:00 GMT"
+      },
+      {
+        "title": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+        "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 15:28:00 GMT"
+      },
+      {
+        "title": "Two battered silver miners are joining forces in a $2.6 billion deal. Here’s what it means for the beaten-down metal.",
+        "link": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 14:59:00 GMT"
+      },
+      {
+        "title": "Micron’s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
+        "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 14:43:00 GMT"
+      },
+      {
+        "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+        "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 14:38:00 GMT"
+      },
+      {
+        "title": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
+        "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 14:32:00 GMT"
+      },
+      {
+        "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+        "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 14:18:00 GMT"
       }
     ],
     "CNBC Top News": [
       {
+        "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+        "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+        "published": "Wed, 16 Dec 2026 12:44:33 GMT"
+      },
+      {
+        "title": "Apple announces $8.5 billion deal with Micron for memory",
+        "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+        "published": "Wed, 16 Dec 2026 15:18:58 GMT"
+      },
+      {
         "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
         "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-        "published": "Wed, 16 Dec 2026 04:13:32 GMT"
+        "published": "Wed, 16 Dec 2026 12:55:28 GMT"
       },
       {
-        "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+        "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
         "link": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-        "published": "Wed, 16 Dec 2026 03:25:47 GMT"
+        "published": "Wed, 16 Dec 2026 15:46:06 GMT"
       },
       {
-        "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-        "link": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
-        "published": "Wed, 16 Dec 2026 02:54:29 GMT"
+        "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+        "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+        "published": "Wed, 16 Dec 2026 15:28:03 GMT"
       },
       {
-        "title": "New York becomes second U.S. city to ban personalized pricing",
-        "link": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html",
-        "published": "Tue, 15 Dec 2026 22:58:33 GMT"
+        "title": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations",
+        "link": "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html",
+        "published": "Wed, 16 Dec 2026 14:49:21 GMT"
       },
       {
-        "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-        "link": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
-        "published": "Wed, 16 Dec 2026 01:30:39 GMT"
+        "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+        "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+        "published": "Wed, 16 Dec 2026 15:27:07 GMT"
       },
       {
-        "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
-        "link": "https://www.cnbc.com/2026/12/15/doubts-around-oracle-reflect-uncertainty-across-the-entire-ai-trade.html",
-        "published": "Tue, 15 Dec 2026 21:05:38 GMT"
-      },
-      {
-        "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-        "link": "https://www.cnbc.com/2026/12/15/alex-pretti-murder-dhs-jesus-ochoa-minneapolis.html",
-        "published": "Wed, 16 Dec 2026 01:16:48 GMT"
-      },
-      {
-        "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-        "link": "https://www.cnbc.com/2026/12/15/hr-block-free-tax-filing-settlement.html",
-        "published": "Tue, 15 Dec 2026 21:46:32 GMT"
+        "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+        "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
+        "published": "Wed, 16 Dec 2026 14:00:01 GMT"
       }
     ]
   }
