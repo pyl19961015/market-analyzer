@@ -1,0 +1,782 @@
+{
+  "generated_at": "2026-12-17T04:33:37",
+  "date": "2026-12-17",
+  "market_sentiment": {
+    "indices": {
+      "S&P 500": {
+        "symbol": "^GSPC",
+        "last": 6974.08,
+        "pct_change": 1.17
+      },
+      "Nasdaq": {
+        "symbol": "^IXIC",
+        "last": 23448.5,
+        "pct_change": 1.48
+      },
+      "Dow Jones": {
+        "symbol": "^DJI",
+        "last": 47916.42,
+        "pct_change": 0.43
+      },
+      "Russell 2000": {
+        "symbol": "^RUT",
+        "last": 2606.77,
+        "pct_change": 0.82
+      },
+      "VIX": {
+        "symbol": "^VIX",
+        "last": 23.77,
+        "pct_change": -6.42
+      },
+      "10Y Treasury Yield": {
+        "symbol": "^TNX",
+        "last": 4.89,
+        "pct_change": 1.16
+      },
+      "US Dollar Index": {
+        "symbol": "DX-Y.NYB",
+        "last": 106.47,
+        "pct_change": 0.71
+      },
+      "Crude Oil WTI": {
+        "symbol": "CL=F",
+        "last": 79.9,
+        "pct_change": 5.02
+      },
+      "Gold": {
+        "symbol": "GC=F",
+        "last": 3701.3,
+        "pct_change": -0.98
+      }
+    },
+    "sectors": {
+      "Technology": {
+        "symbol": "XLK",
+        "last": 156.54,
+        "pct_change": 2.99
+      },
+      "Financials": {
+        "symbol": "XLF",
+        "last": 53.17,
+        "pct_change": 0.68
+      },
+      "Energy": {
+        "symbol": "XLE",
+        "last": 57.19,
+        "pct_change": 0.4
+      },
+      "Health Care": {
+        "symbol": "XLV",
+        "last": 176.34,
+        "pct_change": 0.26
+      },
+      "Consumer Discretionary": {
+        "symbol": "XLY",
+        "last": 113.33,
+        "pct_change": -0.29
+      },
+      "Consumer Staples": {
+        "symbol": "XLP",
+        "last": 87.72,
+        "pct_change": -0.2
+      },
+      "Industrials": {
+        "symbol": "XLI",
+        "last": 160.12,
+        "pct_change": 0.58
+      },
+      "Utilities": {
+        "symbol": "XLU",
+        "last": 41.96,
+        "pct_change": 0.17
+      },
+      "Materials": {
+        "symbol": "XLB",
+        "last": 47.94,
+        "pct_change": -0.13
+      },
+      "Real Estate": {
+        "symbol": "XLRE",
+        "last": 43.76,
+        "pct_change": 0.57
+      },
+      "Communication Services": {
+        "symbol": "XLC",
+        "last": 108.8,
+        "pct_change": 0.73
+      }
+    }
+  },
+  "japan_market": {
+    "indices": {
+      "Nikkei 225": {
+        "symbol": "^N225",
+        "last": 59584.06,
+        "pct_change": 2.67
+      },
+      "TOPIX (ETF代理)": {
+        "symbol": "1306.T",
+        "last": 400.5,
+        "pct_change": 1.68
+      },
+      "USD/JPY": {
+        "symbol": "JPY=X",
+        "last": 162.15,
+        "pct_change": 0.22
+      }
+    }
+  },
+  "rates": {
+    "us": {
+      "effr": 4.14,
+      "target_low": 4.0,
+      "target_high": 4.25,
+      "as_of": "2026-12-15"
+    },
+    "japan": {
+      "yield": 2.614,
+      "as_of": "2026-12-16",
+      "prev_yield": 2.621
+    },
+    "spread_10y": 2.28
+  },
+  "watchlist": {
+    "holdings": {
+      "Corning (持仓)": {
+        "symbol": "GLW",
+        "last": 105.59,
+        "pct_change": 6.48
+      }
+    },
+    "demand_drivers": {
+      "Apple": {
+        "symbol": "AAPL",
+        "last": 326.57,
+        "pct_change": -0.34
+      },
+      "Microsoft": {
+        "symbol": "MSFT",
+        "last": 422.29,
+        "pct_change": 0.0
+      },
+      "Amazon": {
+        "symbol": "AMZN",
+        "last": 250.29,
+        "pct_change": -0.23
+      },
+      "Alphabet": {
+        "symbol": "GOOGL",
+        "last": 266.0,
+        "pct_change": 1.31
+      },
+      "Meta": {
+        "symbol": "META",
+        "last": 677.91,
+        "pct_change": 3.07
+      }
+    },
+    "peers": {
+      "Lumentum": {
+        "symbol": "LITE",
+        "last": 630.44,
+        "pct_change": 7.72
+      },
+      "Coherent": {
+        "symbol": "COHR",
+        "last": 258.98,
+        "pct_change": 3.1
+      },
+      "Amphenol": {
+        "symbol": "APH",
+        "last": 73.61,
+        "pct_change": 4.57
+      },
+      "AGC旭硝子(东京上市)": {
+        "symbol": "5201.T",
+        "last": 4920.0,
+        "pct_change": 1.05
+      }
+    }
+  },
+  "economic_calendar": [
+    {
+      "title": "Tankan Manufacturing Index",
+      "country": "JPY",
+      "date": "2026-12-13T18:50:00-05:00",
+      "impact": "Low",
+      "forecast": "26",
+      "previous": "24"
+    },
+    {
+      "title": "Tankan Non-Manufacturing Index",
+      "country": "JPY",
+      "date": "2026-12-13T18:50:00-05:00",
+      "impact": "Low",
+      "forecast": "35",
+      "previous": "35"
+    },
+    {
+      "title": "Revised Industrial Production m/m",
+      "country": "JPY",
+      "date": "2026-12-13T23:30:00-05:00",
+      "impact": "Low",
+      "forecast": "-1.6%",
+      "previous": "-1.6%"
+    },
+    {
+      "title": "FOMC Member Musalem Speaks",
+      "country": "USD",
+      "date": "2026-12-14T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "FOMC Member Bowman Speaks",
+      "country": "USD",
+      "date": "2026-12-15T07:00:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "ADP Weekly Employment Change",
+      "country": "USD",
+      "date": "2026-12-15T08:15:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "9.0K"
+    },
+    {
+      "title": "Core PPI m/m",
+      "country": "USD",
+      "date": "2026-12-15T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "0.2%",
+      "previous": "0.3%"
+    },
+    {
+      "title": "PPI m/m",
+      "country": "USD",
+      "date": "2026-12-15T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "-0.1%",
+      "previous": "0.3%"
+    },
+    {
+      "title": "Empire State Manufacturing Index",
+      "country": "USD",
+      "date": "2026-12-15T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "10.4",
+      "previous": "7.8"
+    },
+    {
+      "title": "FOMC Member Bowman Speaks",
+      "country": "USD",
+      "date": "2026-12-15T10:00:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "FOMC Member Williams Speaks",
+      "country": "USD",
+      "date": "2026-12-15T13:15:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "TIC Long-Term Purchases",
+      "country": "USD",
+      "date": "2026-12-15T16:00:00-05:00",
+      "impact": "Low",
+      "forecast": "164.2B",
+      "previous": "155.3B"
+    },
+    {
+      "title": "API Weekly Statistical Bulletin",
+      "country": "USD",
+      "date": "2026-12-15T16:30:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "Core Machinery Orders m/m",
+      "country": "JPY",
+      "date": "2026-12-15T18:50:00-05:00",
+      "impact": "Low",
+      "forecast": "1.6%",
+      "previous": "-0.3%"
+    },
+    {
+      "title": "Trade Balance",
+      "country": "JPY",
+      "date": "2026-12-15T18:50:00-05:00",
+      "impact": "Low",
+      "forecast": "-0.78T",
+      "previous": "-0.77T"
+    },
+    {
+      "title": "Flash Manufacturing PMI",
+      "country": "JPY",
+      "date": "2026-12-15T19:30:00-05:00",
+      "impact": "Low",
+      "forecast": "53.5",
+      "previous": "53.7"
+    },
+    {
+      "title": "Tertiary Industry Activity m/m",
+      "country": "JPY",
+      "date": "2026-12-15T23:30:00-05:00",
+      "impact": "Low",
+      "forecast": "0.7%",
+      "previous": "-0.5%"
+    },
+    {
+      "title": "Core Retail Sales m/m",
+      "country": "USD",
+      "date": "2026-12-16T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "-0.1%",
+      "previous": "0.6%"
+    },
+    {
+      "title": "Retail Sales m/m",
+      "country": "USD",
+      "date": "2026-12-16T08:30:00-05:00",
+      "impact": "High",
+      "forecast": "0.0%",
+      "previous": "0.2%"
+    },
+    {
+      "title": "FOMC Member Bowman Speaks",
+      "country": "USD",
+      "date": "2026-12-16T09:00:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "Capacity Utilization Rate",
+      "country": "USD",
+      "date": "2026-12-16T09:15:00-05:00",
+      "impact": "Low",
+      "forecast": "76.7%",
+      "previous": "76.4%"
+    },
+    {
+      "title": "Industrial Production m/m",
+      "country": "USD",
+      "date": "2026-12-16T09:15:00-05:00",
+      "impact": "Low",
+      "forecast": "0.1%",
+      "previous": "-0.4%"
+    },
+    {
+      "title": "Flash Manufacturing PMI",
+      "country": "USD",
+      "date": "2026-12-16T09:45:00-05:00",
+      "impact": "Low",
+      "forecast": "54.0",
+      "previous": "54.5"
+    },
+    {
+      "title": "Flash Services PMI",
+      "country": "USD",
+      "date": "2026-12-16T09:45:00-05:00",
+      "impact": "Low",
+      "forecast": "54.5",
+      "previous": "54.7"
+    },
+    {
+      "title": "Business Inventories m/m",
+      "country": "USD",
+      "date": "2026-12-16T10:00:00-05:00",
+      "impact": "Low",
+      "forecast": "0.7%",
+      "previous": "0.5%"
+    },
+    {
+      "title": "NAHB Housing Market Index",
+      "country": "USD",
+      "date": "2026-12-16T10:00:00-05:00",
+      "impact": "Low",
+      "forecast": "25",
+      "previous": "25"
+    },
+    {
+      "title": "Crude Oil Inventories",
+      "country": "USD",
+      "date": "2026-12-16T10:30:00-05:00",
+      "impact": "Low",
+      "forecast": "2.1M",
+      "previous": "2.4M"
+    },
+    {
+      "title": "Philly Fed Manufacturing Index",
+      "country": "USD",
+      "date": "2026-12-17T08:30:00-05:00",
+      "impact": "Medium",
+      "forecast": "12.3",
+      "previous": "6.3"
+    },
+    {
+      "title": "Building Permits",
+      "country": "USD",
+      "date": "2026-12-17T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "1.31M",
+      "previous": "1.30M"
+    },
+    {
+      "title": "Housing Starts",
+      "country": "USD",
+      "date": "2026-12-17T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "1.26M",
+      "previous": "1.31M"
+    },
+    {
+      "title": "Import Prices m/m",
+      "country": "USD",
+      "date": "2026-12-17T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "-0.4%",
+      "previous": "1.1%"
+    },
+    {
+      "title": "Unemployment Claims",
+      "country": "USD",
+      "date": "2026-12-17T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "195K",
+      "previous": "193K"
+    },
+    {
+      "title": "Pending Home Sales m/m",
+      "country": "USD",
+      "date": "2026-12-17T10:00:00-05:00",
+      "impact": "Low",
+      "forecast": "0.2%",
+      "previous": "-4.7%"
+    },
+    {
+      "title": "Natural Gas Storage",
+      "country": "USD",
+      "date": "2026-12-17T10:30:00-05:00",
+      "impact": "Low",
+      "forecast": "-43B",
+      "previous": "-23B"
+    },
+    {
+      "title": "National Core CPI y/y",
+      "country": "JPY",
+      "date": "2026-12-17T18:30:00-05:00",
+      "impact": "Low",
+      "forecast": "2.6%",
+      "previous": "2.2%"
+    },
+    {
+      "title": "BOJ Policy Rate",
+      "country": "JPY",
+      "date": "2026-12-17T22:30:00-05:00",
+      "impact": "High",
+      "forecast": "<1.50%",
+      "previous": "<1.25%"
+    },
+    {
+      "title": "Monetary Policy Statement",
+      "country": "JPY",
+      "date": "2026-12-17T22:30:00-05:00",
+      "impact": "High",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "BOJ Press Conference",
+      "country": "JPY",
+      "date": "2026-12-18T01:30:00-05:00",
+      "impact": "High",
+      "forecast": "",
+      "previous": ""
+    },
+    {
+      "title": "Current Account",
+      "country": "USD",
+      "date": "2026-12-18T08:30:00-05:00",
+      "impact": "Low",
+      "forecast": "-328B",
+      "previous": "-246B"
+    },
+    {
+      "title": "Revised UoM Consumer Sentiment",
+      "country": "USD",
+      "date": "2026-12-18T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "55.8",
+      "previous": "55.7"
+    },
+    {
+      "title": "Revised UoM Inflation Expectations",
+      "country": "USD",
+      "date": "2026-12-18T10:00:00-05:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "3.5%"
+    },
+    {
+      "title": "CB Leading Index m/m",
+      "country": "USD",
+      "date": "2026-12-18T10:00:00-05:00",
+      "impact": "Low",
+      "forecast": "-0.1%",
+      "previous": "-0.3%"
+    }
+  ],
+  "fed_policy": {
+    "Press Releases": [
+      {
+        "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+        "published": "Fri, 11 Dec 2026 16:00:00 GMT",
+        "summary": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank"
+      },
+      {
+        "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+        "published": "Thu, 10 Dec 2026 16:45:00 GMT",
+        "summary": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system"
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "summary": "Federal Reserve issues FOMC statement"
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+      },
+      {
+        "title": "Federal Reserve Board announces approval of application by First Bancorp",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+        "published": "Fri, 4 Dec 2026 21:30:00 GMT",
+        "summary": "Federal Reserve Board announces approval of application by First Bancorp"
+      },
+      {
+        "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+        "published": "Tue, 1 Dec 2026 21:00:00 GMT",
+        "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure"
+      },
+      {
+        "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+        "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+        "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
+      },
+      {
+        "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+        "published": "Wed, 25 Nov 2026 20:00:00 GMT",
+        "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
+      }
+    ],
+    "Speeches": [
+      {
+        "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
+        "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+        "published": "Wed, 16 Dec 2026 14:00:00 GMT",
+        "summary": "Speech At &quot;Balancing Innovation with Ideals and Integrity: Evolution and Revolution with Lessons from Legacies&quot; Yale CEO Summit hosted by the Chief Executive Leadership Institute, Yale School of Management, New York, New York"
+      },
+      {
+        "title": "Bowman, Introductory Remarks",
+        "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261215a.htm",
+        "published": "Tue, 15 Dec 2026 12:00:00 GMT",
+        "summary": "Speech At the Financial Stability Board Virtual Outreach Event on the Consultation Report for Regulatory and Supervisory Modernisation (via pre-recorded video)"
+      },
+      {
+        "title": "Cook, Continuous Improvement in Financial Stability Analysis",
+        "link": "https://www.federalreserve.gov/newsevents/speech/cook20261211a.htm",
+        "published": "Fri, 11 Dec 2026 19:15:00 GMT",
+        "summary": "Speech At the New York Association for Business Economics, New York, New York"
+      },
+      {
+        "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
+        "link": "https://www.federalreserve.gov/newsevents/speech/bowman20261125a.htm",
+        "published": "Wed, 25 Nov 2026 12:25:00 GMT",
+        "summary": "Speech At the ASBA–BCBS–FSI High-Level Meeting for the Americas on Banking Supervision, Bras&iacute;lia, Brazil (via pre-recorded video)"
+      },
+      {
+        "title": "Cook, The U.S. Economy in Global Context",
+        "link": "https://www.federalreserve.gov/newsevents/speech/cook20261120a.htm",
+        "published": "Fri, 20 Nov 2026 17:15:00 GMT",
+        "summary": "Speech At the XXIX Annual Conference of the Central Bank of Chile, Santiago, Chile"
+      },
+      {
+        "title": "Waller, Opening Remarks",
+        "link": "https://www.federalreserve.gov/newsevents/speech/waller20261120a.htm",
+        "published": "Fri, 20 Nov 2026 13:25:00 GMT",
+        "summary": "Speech At the 2026 College Fed Challenge Finals, Board of Governors of the Federal Reserve System, Washington, D.C."
+      },
+      {
+        "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
+        "link": "https://www.federalreserve.gov/newsevents/speech/jefferson20261119a.htm",
+        "published": "Thu, 19 Nov 2026 14:25:00 GMT",
+        "summary": "Speech At the International Monetary Fund and Central Bank of Brazil Conference “A Quarter Century of Inflation Targeting in Latin America:  Progress, Challenges, and the Road Ahead,” Bras&iacute;lia, Brazil"
+      },
+      {
+        "title": "Barr, Investing in America’s Underserved Communities",
+        "link": "https://www.federalreserve.gov/newsevents/speech/barr20261118a.htm",
+        "published": "Wed, 18 Nov 2026 18:35:00 GMT",
+        "summary": "Speech At Making Missing Markets: Catalyzing Capital and Igniting Innovation, Federal Reserve Bank of New York, New York, New York"
+      }
+    ],
+    "FOMC Press Releases": [
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "summary": "Federal Reserve issues FOMC statement"
+      },
+      {
+        "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+        "published": "Wed, 9 Dec 2026 19:00:00 GMT",
+        "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+      },
+      {
+        "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+        "published": "Tue, 24 Nov 2026 19:00:00 GMT",
+        "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026"
+      },
+      {
+        "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+        "published": "Wed, 18 Nov 2026 19:00:00 GMT",
+        "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026"
+      },
+      {
+        "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
+        "published": "Thu, 12 Nov 2026 17:45:00 GMT",
+        "summary": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027"
+      },
+      {
+        "title": "Federal Reserve issues FOMC statement",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+        "published": "Wed, 28 Oct 2026 18:00:00 GMT",
+        "summary": "Federal Reserve issues FOMC statement"
+      },
+      {
+        "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
+        "published": "Tue, 13 Oct 2026 18:00:00 GMT",
+        "summary": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026"
+      },
+      {
+        "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026",
+        "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
+        "published": "Wed, 7 Oct 2026 18:00:00 GMT",
+        "summary": "Minutes of the Federal Open Market Committee, September 15-16, 2026"
+      }
+    ]
+  },
+  "news": {
+    "Yahoo Finance": [
+      {
+        "error": "<unknown>:53:4: mismatched tag"
+      }
+    ],
+    "MarketWatch Top Stories": [
+      {
+        "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+        "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+        "published": "Thu, 17 Dec 2026 01:30:00 GMT"
+      },
+      {
+        "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+        "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+        "published": "Thu, 17 Dec 2026 01:16:00 GMT"
+      },
+      {
+        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+        "published": "Thu, 17 Dec 2026 01:15:00 GMT"
+      },
+      {
+        "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
+        "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 23:27:00 GMT"
+      },
+      {
+        "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+        "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 22:48:00 GMT"
+      },
+      {
+        "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
+        "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 22:46:00 GMT"
+      },
+      {
+        "title": "Micron’s earnings report is expected to show major growth — but Wall Street is jittery",
+        "link": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 21:54:00 GMT"
+      },
+      {
+        "title": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+        "link": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+        "published": "Wed, 16 Dec 2026 21:41:00 GMT"
+      }
+    ],
+    "CNBC Top News": [
+      {
+        "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+        "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+        "published": "Wed, 16 Dec 2026 22:44:02 GMT"
+      },
+      {
+        "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+        "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+        "published": "Thu, 17 Dec 2026 01:34:16 GMT"
+      },
+      {
+        "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+        "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+        "published": "Thu, 17 Dec 2026 00:52:38 GMT"
+      },
+      {
+        "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+        "link": "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html",
+        "published": "Thu, 17 Dec 2026 04:08:45 GMT"
+      },
+      {
+        "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+        "link": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+        "published": "Thu, 17 Dec 2026 01:14:18 GMT"
+      },
+      {
+        "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+        "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+        "published": "Wed, 16 Dec 2026 23:18:14 GMT"
+      },
+      {
+        "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+        "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+        "published": "Thu, 17 Dec 2026 03:40:41 GMT"
+      },
+      {
+        "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+        "link": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+        "published": "Thu, 17 Dec 2026 00:01:01 GMT"
+      }
+    ]
+  }
+}
