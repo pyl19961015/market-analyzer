@@ -1,109 +1,109 @@
 {
-  "generated_at": "2026-12-18T17:54:05",
+  "generated_at": "2026-12-18T21:33:08",
   "date": "2026-12-18",
   "market_sentiment": {
     "indices": {
       "S&P 500": {
         "symbol": "^GSPC",
-        "last": 7288.77,
-        "pct_change": 1.28
+        "last": 7301.33,
+        "pct_change": 1.46
       },
       "Nasdaq": {
         "symbol": "^IXIC",
-        "last": 24741.25,
-        "pct_change": 1.31
+        "last": 24888.18,
+        "pct_change": 1.92
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "last": 49638.64,
-        "pct_change": 1.36
+        "last": 49574.63,
+        "pct_change": 1.23
       },
       "Russell 2000": {
         "symbol": "^RUT",
-        "last": 2697.95,
-        "pct_change": 1.13
+        "last": 2687.17,
+        "pct_change": 0.72
       },
       "VIX": {
         "symbol": "^VIX",
-        "last": 17.94,
-        "pct_change": -11.97
+        "last": 17.39,
+        "pct_change": -14.67
       },
       "10Y Treasury Yield": {
         "symbol": "^TNX",
         "last": 4.98,
-        "pct_change": 0.24
+        "pct_change": 0.16
       },
       "US Dollar Index": {
         "symbol": "DX-Y.NYB",
-        "last": 106.3,
-        "pct_change": 0.24
+        "last": 106.43,
+        "pct_change": 0.36
       },
       "Crude Oil WTI": {
         "symbol": "CL=F",
-        "last": 81.14,
-        "pct_change": -0.45
+        "last": 80.97,
+        "pct_change": -0.66
       },
       "Gold": {
         "symbol": "GC=F",
-        "last": null,
-        "pct_change": null
+        "last": 3668.3,
+        "pct_change": -1.78
       }
     },
     "sectors": {
       "Technology": {
         "symbol": "XLK",
-        "last": 167.19,
-        "pct_change": 1.03
+        "last": 168.27,
+        "pct_change": 1.69
       },
       "Financials": {
         "symbol": "XLF",
-        "last": 55.03,
-        "pct_change": 1.45
+        "last": 54.91,
+        "pct_change": 1.22
       },
       "Energy": {
         "symbol": "XLE",
-        "last": 59.91,
-        "pct_change": 2.08
+        "last": 60.05,
+        "pct_change": 2.32
       },
       "Health Care": {
         "symbol": "XLV",
-        "last": 178.1,
-        "pct_change": 0.17
+        "last": 178.04,
+        "pct_change": 0.13
       },
       "Consumer Discretionary": {
         "symbol": "XLY",
-        "last": 117.81,
-        "pct_change": 2.12
+        "last": 117.67,
+        "pct_change": 2.0
       },
       "Consumer Staples": {
         "symbol": "XLP",
-        "last": 89.27,
-        "pct_change": 1.42
+        "last": 89.14,
+        "pct_change": 1.27
       },
       "Industrials": {
         "symbol": "XLI",
-        "last": 166.26,
-        "pct_change": 1.6
+        "last": 165.98,
+        "pct_change": 1.43
       },
       "Utilities": {
         "symbol": "XLU",
         "last": 42.97,
-        "pct_change": 0.6
+        "pct_change": 0.59
       },
       "Materials": {
         "symbol": "XLB",
-        "last": 49.08,
-        "pct_change": 1.25
+        "last": 48.96,
+        "pct_change": 1.01
       },
       "Real Estate": {
         "symbol": "XLRE",
-        "last": 44.58,
-        "pct_change": 0.83
+        "last": 44.3,
+        "pct_change": 0.2
       },
       "Communication Services": {
         "symbol": "XLC",
-        "last": 113.58,
-        "pct_change": 2.22
+        "last": 113.99,
+        "pct_change": 2.58
       }
     }
   },
@@ -116,13 +116,13 @@
       },
       "TOPIX (ETF代理)": {
         "symbol": "1306.T",
-        "last": 400.7,
-        "pct_change": 1.73
+        "last": 404.3,
+        "pct_change": 0.9
       },
       "USD/JPY": {
         "symbol": "JPY=X",
-        "last": 161.62,
-        "pct_change": -0.32
+        "last": 161.81,
+        "pct_change": -0.2
       }
     }
   },
@@ -144,52 +144,52 @@
     "holdings": {
       "Corning (持仓)": {
         "symbol": "GLW",
-        "last": 111.28,
-        "pct_change": -0.63
+        "last": 111.62,
+        "pct_change": -0.33
       }
     },
     "demand_drivers": {
       "Apple": {
         "symbol": "AAPL",
-        "last": 337.19,
-        "pct_change": 2.57
+        "last": 337.76,
+        "pct_change": 2.75
       },
       "Microsoft": {
         "symbol": "MSFT",
-        "last": 448.29,
-        "pct_change": 2.07
+        "last": 452.15,
+        "pct_change": 2.95
       },
       "Amazon": {
         "symbol": "AMZN",
-        "last": 265.07,
-        "pct_change": 2.17
+        "last": 264.38,
+        "pct_change": 1.91
       },
       "Alphabet": {
         "symbol": "GOOGL",
-        "last": 282.23,
-        "pct_change": 0.83
+        "last": 282.49,
+        "pct_change": 0.92
       },
       "Meta": {
         "symbol": "META",
-        "last": 713.73,
-        "pct_change": 1.41
+        "last": 712.46,
+        "pct_change": 1.23
       }
     },
     "peers": {
       "Lumentum": {
         "symbol": "LITE",
-        "last": 690.17,
-        "pct_change": -1.32
+        "last": 691.19,
+        "pct_change": -1.18
       },
       "Coherent": {
         "symbol": "COHR",
-        "last": 293.47,
-        "pct_change": 2.12
+        "last": 293.34,
+        "pct_change": 2.08
       },
       "Amphenol": {
         "symbol": "APH",
-        "last": 78.57,
-        "pct_change": 1.52
+        "last": 78.62,
+        "pct_change": 1.58
       },
       "AGC旭硝子(东京上市)": {
         "symbol": "5201.T",
@@ -696,51 +696,56 @@
     ],
     "MarketWatch Top Stories": [
       {
-        "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
-        "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
-        "published": "Fri, 18 Dec 2026 17:51:00 GMT"
+        "title": "Perella Weinberg’s stock plunge exposes Wall Street’s increasing run-on-the-rainmaker risk",
+        "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 20:47:00 GMT"
       },
       {
-        "title": "Here’s the setup for tech stocks to rally through the end of the year",
-        "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-        "published": "Fri, 18 Dec 2026 17:44:00 GMT"
-      },
-      {
-        "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-        "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-        "published": "Fri, 18 Dec 2026 17:15:00 GMT"
-      },
-      {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "published": "Fri, 18 Dec 2026 16:56:00 GMT"
-      },
-      {
-        "title": "SpaceX is taking another shot at an elusive move that could unlock rocketry’s biggest prize",
-        "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-        "published": "Fri, 18 Dec 2026 16:52:00 GMT"
+        "title": "Warren Buffett’s will is full of information — but is it too much information?",
+        "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 18:37:00 GMT"
       },
       {
         "title": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
         "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
-        "published": "Fri, 18 Dec 2026 16:38:00 GMT"
+        "published": "Fri, 18 Dec 2026 18:25:00 GMT"
       },
       {
-        "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-        "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-        "published": "Fri, 18 Dec 2026 16:03:00 GMT"
+        "title": "My best friend paused paying off her $61,000 in student loans for years. Here’s what experts say she should do.",
+        "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 18:24:00 GMT"
       },
       {
-        "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
-        "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-        "published": "Fri, 18 Dec 2026 15:51:00 GMT"
+        "title": "Are you wealthy for your age? Here’s the net worth that puts you in the top 10% for your age group.",
+        "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 18:18:00 GMT"
+      },
+      {
+        "title": "We traveled to Italy on a Social Security budget — and saved hundreds using AI",
+        "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 18:14:00 GMT"
+      },
+      {
+        "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+        "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 18:00:00 GMT"
+      },
+      {
+        "title": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
+        "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
+        "published": "Fri, 18 Dec 2026 17:51:00 GMT"
       }
     ],
     "CNBC Top News": [
       {
-        "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-        "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
-        "published": "Fri, 18 Dec 2026 15:15:23 GMT"
+        "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
+        "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+        "published": "Fri, 18 Dec 2026 21:31:10 GMT"
+      },
+      {
+        "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+        "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+        "published": "Fri, 18 Dec 2026 18:38:32 GMT"
       },
       {
         "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -748,34 +753,29 @@
         "published": "Fri, 18 Dec 2026 17:11:02 GMT"
       },
       {
-        "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-        "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-        "published": "Fri, 18 Dec 2026 17:02:45 GMT"
+        "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
+        "link": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
+        "published": "Fri, 18 Dec 2026 21:28:48 GMT"
       },
       {
-        "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-        "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-        "published": "Fri, 18 Dec 2026 17:50:23 GMT"
+        "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+        "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+        "published": "Fri, 18 Dec 2026 17:09:50 GMT"
       },
       {
-        "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-        "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-        "published": "Fri, 18 Dec 2026 17:37:18 GMT"
+        "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+        "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+        "published": "Fri, 18 Dec 2026 19:58:58 GMT"
       },
       {
-        "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
-        "link": "https://www.cnbc.com/2026/12/18/constellation-energy-is-more-than-an-ai-power-play-why-im-buying-the-stock.html",
-        "published": "Fri, 18 Dec 2026 16:23:08 GMT"
+        "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
+        "link": "https://www.cnbc.com/2026/12/18/anthropic-enterprise-ai-nasdaq-100.html",
+        "published": "Fri, 18 Dec 2026 20:01:52 GMT"
       },
       {
-        "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-        "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-        "published": "Fri, 18 Dec 2026 14:48:16 GMT"
-      },
-      {
-        "title": "Google launches Gemini Helium AI model that can cut coding costs",
-        "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-        "published": "Fri, 18 Dec 2026 16:35:38 GMT"
+        "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+        "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+        "published": "Fri, 18 Dec 2026 19:25:48 GMT"
       }
     ]
   }
