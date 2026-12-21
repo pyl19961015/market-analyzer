@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:51:45",
+  "generated_at": "2026-12-21T11:29:25",
   "date": "2026-12-21",
   "market_sentiment": {
     "indices": {
@@ -25,8 +25,8 @@
       },
       "VIX": {
         "symbol": "^VIX",
-        "last": 17.39,
-        "pct_change": -14.67
+        "last": 17.75,
+        "pct_change": 2.07
       },
       "10Y Treasury Yield": {
         "symbol": "^TNX",
@@ -35,18 +35,18 @@
       },
       "US Dollar Index": {
         "symbol": "DX-Y.NYB",
-        "last": 106.29,
-        "pct_change": 0.0
+        "last": 106.14,
+        "pct_change": -0.14
       },
       "Crude Oil WTI": {
         "symbol": "CL=F",
-        "last": null,
-        "pct_change": null
+        "last": 80.77,
+        "pct_change": -0.59
       },
       "Gold": {
         "symbol": "GC=F",
-        "last": 3669.5,
-        "pct_change": -0.23
+        "last": null,
+        "pct_change": null
       }
     },
     "sectors": {
@@ -111,18 +111,18 @@
     "indices": {
       "Nikkei 225": {
         "symbol": "^N225",
-        "last": 61370.87,
-        "pct_change": 1.47
+        "last": 61438.76,
+        "pct_change": 1.58
       },
       "TOPIX (ETF代理)": {
         "symbol": "1306.T",
-        "last": 410.3,
-        "pct_change": 1.48
+        "last": 411.1,
+        "pct_change": 1.68
       },
       "USD/JPY": {
         "symbol": "JPY=X",
-        "last": 161.74,
-        "pct_change": 0.15
+        "last": 161.52,
+        "pct_change": 0.02
       }
     }
   },
@@ -193,12 +193,20 @@
       },
       "AGC旭硝子(东京上市)": {
         "symbol": "5201.T",
-        "last": 4986.0,
-        "pct_change": 1.09
+        "last": 4977.0,
+        "pct_change": 0.91
       }
     }
   },
   "economic_calendar": [
+    {
+      "title": "BOJ Core CPI y/y",
+      "country": "JPY",
+      "date": "2026-12-22T00:00:00-05:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "2.3%"
+    },
     {
       "title": "ADP Weekly Employment Change",
       "country": "USD",
@@ -536,71 +544,66 @@
     ],
     "MarketWatch Top Stories": [
       {
-        "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-        "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-        "published": "Sun, 20 Dec 2026 17:05:00 GMT"
+        "title": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
+        "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 11:21:00 GMT"
       },
       {
         "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
         "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-        "published": "Sun, 20 Dec 2026 16:45:00 GMT"
+        "published": "Mon, 21 Dec 2026 11:15:00 GMT"
       },
       {
-        "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
-        "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-        "published": "Sun, 20 Dec 2026 15:01:00 GMT"
+        "title": "Is the AI slump over? Citadel Securities just turned bullish for the first time since summer.",
+        "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 11:08:00 GMT"
       },
       {
-        "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
-        "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
-        "published": "Sun, 20 Dec 2026 14:59:00 GMT"
+        "title": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here’s where to put your money next.",
+        "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 10:21:00 GMT"
       },
       {
-        "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-        "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-        "published": "Sun, 20 Dec 2026 14:00:00 GMT"
+        "title": "‘I almost blew a gasket’: I put $5,000 in a 529 for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+        "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 10:15:00 GMT"
       },
       {
-        "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
-        "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
-        "published": "Sun, 20 Dec 2026 13:00:00 GMT"
+        "title": "Nicolas Cage’s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
+        "link": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 10:03:00 GMT"
       },
       {
-        "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-        "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-        "published": "Sat, 19 Dec 2026 23:00:00 GMT"
+        "title": "Is Santa real? Goldman Sachs says these forces could drive a stock-market rally into the end of the year.",
+        "link": "https://www.marketwatch.com/story/is-santa-real-goldman-sachs-says-market-forces-could-drive-a-stock-market-rally-into-the-end-of-the-year-732dfeb5?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 10:00:00 GMT"
       },
       {
-        "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-        "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-        "published": "Sat, 19 Dec 2026 22:00:00 GMT"
+        "title": "TV host Andy Cohen buys a $3.1 million condo in a historic West Village building he already lives in",
+        "link": "https://www.marketwatch.com/story/tv-host-andy-cohen-buys-a-3-1-million-condo-in-a-historic-west-village-building-he-already-lives-in-c20efc4a?mod=mw_rss_topstories",
+        "published": "Mon, 21 Dec 2026 09:58:00 GMT"
       }
     ],
     "CNBC Top News": [
       {
-        "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-        "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-        "published": "Sun, 20 Dec 2026 20:06:14 GMT"
+        "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+        "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+        "published": "Mon, 21 Dec 2026 10:29:41 GMT"
+      },
+      {
+        "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+        "link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+        "published": "Mon, 21 Dec 2026 10:55:35 GMT"
       },
       {
         "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
         "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-        "published": "Mon, 21 Dec 2026 01:35:58 GMT"
+        "published": "Mon, 21 Dec 2026 08:28:12 GMT"
       },
       {
-        "title": "Nvidia customer Megaspeed could face further action in Singapore",
-        "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-        "published": "Mon, 21 Dec 2026 03:38:01 GMT"
-      },
-      {
-        "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-        "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-        "published": "Mon, 21 Dec 2026 03:46:08 GMT"
-      },
-      {
-        "title": "Anthropic to block Claude from being used to pretrain new AI models",
-        "link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "published": "Sun, 20 Dec 2026 19:30:58 GMT"
+        "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+        "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+        "published": "Mon, 21 Dec 2026 05:04:04 GMT"
       },
       {
         "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
@@ -608,14 +611,19 @@
         "published": "Sun, 20 Dec 2026 12:33:47 GMT"
       },
       {
-        "title": "SpaceX aborts Starship test flight due to fuel leak",
-        "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-        "published": "Sun, 20 Dec 2026 22:39:30 GMT"
+        "title": "Annual defense bill fails for first time in over six decades",
+        "link": "https://www.cnbc.com/2026/12/20/ndaa-failure-defense-bill-senate-congress.html",
+        "published": "Sun, 20 Dec 2026 20:07:09 GMT"
       },
       {
-        "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-        "link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-        "published": "Sun, 20 Dec 2026 18:18:29 GMT"
+        "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+        "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+        "published": "Sun, 20 Dec 2026 12:45:45 GMT"
+      },
+      {
+        "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+        "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+        "published": "Sat, 19 Dec 2026 14:30:01 GMT"
       }
     ]
   }
