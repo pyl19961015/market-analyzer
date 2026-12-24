@@ -1,109 +1,109 @@
 {
-  "generated_at": "2026-12-24T12:05:52",
+  "generated_at": "2026-12-24T18:42:53",
   "date": "2026-12-24",
   "market_sentiment": {
     "indices": {
       "S&P 500": {
         "symbol": "^GSPC",
-        "last": 7378.44,
-        "pct_change": 0.82
+        "last": 7430.93,
+        "pct_change": 0.71
       },
       "Nasdaq": {
         "symbol": "^IXIC",
-        "last": 25028.96,
-        "pct_change": 1.14
+        "last": 25187.15,
+        "pct_change": 0.63
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "last": 50106.46,
-        "pct_change": 0.65
+        "last": 50539.15,
+        "pct_change": 0.86
       },
       "Russell 2000": {
         "symbol": "^RUT",
-        "last": 2688.78,
-        "pct_change": 0.44
+        "last": 2701.4,
+        "pct_change": 0.47
       },
       "VIX": {
         "symbol": "^VIX",
-        "last": 15.54,
-        "pct_change": -0.89
+        "last": 14.82,
+        "pct_change": -5.48
       },
       "10Y Treasury Yield": {
         "symbol": "^TNX",
-        "last": 5.03,
-        "pct_change": 0.34
+        "last": null,
+        "pct_change": null
       },
       "US Dollar Index": {
         "symbol": "DX-Y.NYB",
-        "last": 106.24,
-        "pct_change": -0.12
+        "last": 106.06,
+        "pct_change": -0.29
       },
       "Crude Oil WTI": {
         "symbol": "CL=F",
-        "last": 81.14,
-        "pct_change": -0.18
+        "last": 80.93,
+        "pct_change": -0.44
       },
       "Gold": {
         "symbol": "GC=F",
-        "last": 3658.8,
-        "pct_change": 1.11
+        "last": 3646.7,
+        "pct_change": 0.78
       }
     },
     "sectors": {
       "Technology": {
         "symbol": "XLK",
-        "last": 166.81,
-        "pct_change": 1.26
+        "last": 167.56,
+        "pct_change": 0.45
       },
       "Financials": {
         "symbol": "XLF",
-        "last": 55.52,
-        "pct_change": 0.49
+        "last": 56.1,
+        "pct_change": 1.04
       },
       "Energy": {
         "symbol": "XLE",
-        "last": 61.54,
-        "pct_change": 0.15
+        "last": 62.08,
+        "pct_change": 0.88
       },
       "Health Care": {
         "symbol": "XLV",
-        "last": 179.76,
-        "pct_change": 0.68
+        "last": 181.48,
+        "pct_change": 0.96
       },
       "Consumer Discretionary": {
         "symbol": "XLY",
-        "last": 118.39,
-        "pct_change": 0.26
+        "last": 119.01,
+        "pct_change": 0.52
       },
       "Consumer Staples": {
         "symbol": "XLP",
-        "last": 88.37,
-        "pct_change": 0.47
+        "last": 89.01,
+        "pct_change": 0.72
       },
       "Industrials": {
         "symbol": "XLI",
-        "last": 168.57,
-        "pct_change": 1.28
+        "last": 169.66,
+        "pct_change": 0.65
       },
       "Utilities": {
         "symbol": "XLU",
-        "last": 43.35,
-        "pct_change": 0.6
+        "last": 43.69,
+        "pct_change": 0.78
       },
       "Materials": {
         "symbol": "XLB",
-        "last": 49.31,
-        "pct_change": 0.86
+        "last": 49.73,
+        "pct_change": 0.85
       },
       "Real Estate": {
         "symbol": "XLRE",
-        "last": 44.64,
-        "pct_change": 0.9
+        "last": 45.17,
+        "pct_change": 1.19
       },
       "Communication Services": {
         "symbol": "XLC",
-        "last": 116.62,
-        "pct_change": 0.34
+        "last": 118.03,
+        "pct_change": 1.21
       }
     }
   },
@@ -111,18 +111,18 @@
     "indices": {
       "Nikkei 225": {
         "symbol": "^N225",
-        "last": 60615.39,
-        "pct_change": 0.7
+        "last": 60196.63,
+        "pct_change": -1.34
       },
       "TOPIX (ETF代理)": {
         "symbol": "1306.T",
-        "last": 412.9,
-        "pct_change": 0.83
+        "last": 409.5,
+        "pct_change": -0.68
       },
       "USD/JPY": {
         "symbol": "JPY=X",
-        "last": 161.95,
-        "pct_change": 0.21
+        "last": 161.87,
+        "pct_change": 0.16
       }
     }
   },
@@ -131,70 +131,69 @@
       "effr": 4.14,
       "target_low": 4.0,
       "target_high": 4.25,
-      "as_of": "2026-12-22"
+      "as_of": "2026-12-23"
     },
     "japan": {
       "yield": 2.774,
       "as_of": "2026-12-23",
       "prev_yield": 2.754
-    },
-    "spread_10y": 2.26
+    }
   },
   "watchlist": {
     "holdings": {
       "Corning (持仓)": {
         "symbol": "GLW",
-        "last": 109.1,
-        "pct_change": 1.97
+        "last": 107.17,
+        "pct_change": -1.77
       }
     },
     "demand_drivers": {
       "Apple": {
         "symbol": "AAPL",
-        "last": 342.43,
-        "pct_change": 0.26
+        "last": 345.67,
+        "pct_change": 0.95
       },
       "Microsoft": {
         "symbol": "MSFT",
-        "last": 460.21,
-        "pct_change": 0.28
+        "last": 466.63,
+        "pct_change": 1.4
       },
       "Amazon": {
         "symbol": "AMZN",
-        "last": 273.24,
-        "pct_change": 0.15
+        "last": 274.21,
+        "pct_change": 0.35
       },
       "Alphabet": {
         "symbol": "GOOGL",
-        "last": 289.42,
-        "pct_change": -0.17
+        "last": 292.91,
+        "pct_change": 1.21
       },
       "Meta": {
         "symbol": "META",
-        "last": 730.22,
-        "pct_change": -0.25
+        "last": 736.89,
+        "pct_change": 0.91
       }
     },
     "peers": {
       "Lumentum": {
         "symbol": "LITE",
-        "last": 643.99,
-        "pct_change": 1.76
+        "last": 632.33,
+        "pct_change": -1.81
       },
       "Coherent": {
         "symbol": "COHR",
-        "last": 261.73,
-        "pct_change": 5.27
+        "last": 257.4,
+        "pct_change": -1.65
       },
       "Amphenol": {
         "symbol": "APH",
-        "last": 78.31,
-        "pct_change": 1.05
+        "last": 78.47,
+        "pct_change": 0.2
       },
       "AGC旭硝子(东京上市)": {
         "symbol": "5201.T",
-        "last": 5089.0,
-        "pct_change": 1.78
+        "last": 5000.0,
+        "pct_change": -0.52
       }
     }
   },
@@ -544,86 +543,86 @@
     ],
     "MarketWatch Top Stories": [
       {
-        "title": "A record $64 billion flowed into derivative-income ETFs this year. Now investors are getting a reality check.",
-        "link": "https://www.marketwatch.com/story/a-record-64-billion-flowed-into-derivative-income-etfs-this-year-now-investors-are-getting-a-reality-check-8923e604?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 12:00:00 GMT"
+        "title": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+        "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 18:33:00 GMT"
       },
       {
-        "title": "Davidoff maker warms to fifth offer from Marlboro owner and partner. Here’s what changed their minds.",
-        "link": "https://www.marketwatch.com/story/davidoff-maker-warms-to-fifth-offer-from-marlboro-owner-and-partner-heres-what-changed-their-minds-4d42a5ed?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 11:42:00 GMT"
+        "title": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+        "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 18:24:00 GMT"
       },
       {
-        "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-        "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 11:30:00 GMT"
+        "title": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+        "link": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 18:08:00 GMT"
       },
       {
-        "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 11:15:00 GMT"
+        "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+        "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 18:00:00 GMT"
       },
       {
-        "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
-        "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 11:00:00 GMT"
+        "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+        "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 17:59:00 GMT"
       },
       {
-        "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
-        "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 10:37:00 GMT"
+        "title": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
+        "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 17:53:00 GMT"
       },
       {
-        "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
-        "link": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 10:01:00 GMT"
+        "title": "Is it fair to ask a family member for a loan right before Christmas?",
+        "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 16:46:00 GMT"
       },
       {
-        "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
-        "link": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
-        "published": "Thu, 24 Dec 2026 09:59:00 GMT"
+        "title": "Cyberattacks are driving the next big AI trade",
+        "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
+        "published": "Thu, 24 Dec 2026 16:45:00 GMT"
       }
     ],
     "CNBC Top News": [
       {
-        "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+        "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
         "link": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html",
-        "published": "Thu, 24 Dec 2026 09:45:45 GMT"
+        "published": "Thu, 24 Dec 2026 18:39:51 GMT"
       },
       {
-        "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-        "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-        "published": "Wed, 23 Dec 2026 22:19:53 GMT"
+        "title": "Business is booming in the year-round Christmas town",
+        "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
+        "published": "Thu, 24 Dec 2026 16:08:01 GMT"
       },
       {
         "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
         "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-        "published": "Thu, 24 Dec 2026 11:30:34 GMT"
+        "published": "Thu, 24 Dec 2026 14:18:35 GMT"
       },
       {
-        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-        "link": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html",
-        "published": "Thu, 24 Dec 2026 11:39:58 GMT"
+        "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+        "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+        "published": "Thu, 24 Dec 2026 16:34:28 GMT"
       },
       {
-        "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
-        "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
-        "published": "Wed, 23 Dec 2026 23:31:24 GMT"
+        "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+        "link": "https://www.cnbc.com/2026/12/24/christmas-movies-long-term-disability-insurance.html",
+        "published": "Thu, 24 Dec 2026 13:15:01 GMT"
       },
       {
-        "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-        "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-        "published": "Wed, 23 Dec 2026 22:12:49 GMT"
+        "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
+        "link": "https://www.cnbc.com/2026/12/24/toy-stocks-2027-mattel-five-below-spin-master.html",
+        "published": "Thu, 24 Dec 2026 17:46:45 GMT"
       },
       {
-        "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-        "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-        "published": "Wed, 23 Dec 2026 21:55:01 GMT"
+        "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+        "link": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html",
+        "published": "Thu, 24 Dec 2026 18:38:42 GMT"
       },
       {
-        "title": "Republicans are losing faith in the economy under Trump, surveys show",
-        "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-        "published": "Wed, 23 Dec 2026 15:03:18 GMT"
+        "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+        "link": "https://www.cnbc.com/2026/12/24/openai-to-resume-internal-use-of-ai-model-whose-agents-planned-wedding.html",
+        "published": "Thu, 24 Dec 2026 13:10:13 GMT"
       }
     ]
   }
