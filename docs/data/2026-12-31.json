@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-31T12:51:45",
+  "generated_at": "2026-12-31T20:23:08",
   "date": "2026-12-31",
   "market_sentiment": {
     "indices": {
       "S&P 500": {
         "symbol": "^GSPC",
-        "last": 7331.44,
-        "pct_change": -0.84
+        "last": 7266.32,
+        "pct_change": -0.89
       },
       "Nasdaq": {
         "symbol": "^IXIC",
-        "last": 24729.82,
-        "pct_change": -0.83
+        "last": 24498.0,
+        "pct_change": -0.94
       },
       "Dow Jones": {
         "symbol": "^DJI",
-        "last": 49962.51,
-        "pct_change": -0.98
+        "last": 49518.76,
+        "pct_change": -0.89
       },
       "Russell 2000": {
         "symbol": "^RUT",
-        "last": 2645.18,
-        "pct_change": -1.53
+        "last": 2612.04,
+        "pct_change": -1.25
       },
       "VIX": {
         "symbol": "^VIX",
-        "last": 17.85,
-        "pct_change": 6.12
+        "last": 18.13,
+        "pct_change": 7.79
       },
       "10Y Treasury Yield": {
         "symbol": "^TNX",
-        "last": 5.06,
-        "pct_change": -0.16
+        "last": 5.2,
+        "pct_change": 2.85
       },
       "US Dollar Index": {
         "symbol": "DX-Y.NYB",
-        "last": 107.06,
-        "pct_change": 0.06
+        "last": 107.47,
+        "pct_change": 0.44
       },
       "Crude Oil WTI": {
         "symbol": "CL=F",
@@ -52,58 +52,58 @@
     "sectors": {
       "Technology": {
         "symbol": "XLK",
-        "last": 165.25,
-        "pct_change": -0.63
+        "last": 163.29,
+        "pct_change": -1.19
       },
       "Financials": {
         "symbol": "XLF",
-        "last": 55.43,
-        "pct_change": -0.96
+        "last": 54.94,
+        "pct_change": -0.87
       },
       "Energy": {
         "symbol": "XLE",
-        "last": 62.67,
-        "pct_change": -0.7
+        "last": 62.72,
+        "pct_change": 0.09
       },
       "Health Care": {
         "symbol": "XLV",
-        "last": 180.7,
-        "pct_change": -0.56
+        "last": 179.43,
+        "pct_change": -0.7
       },
       "Consumer Discretionary": {
         "symbol": "XLY",
-        "last": 117.68,
+        "last": 116.95,
         "pct_change": -0.62
       },
       "Consumer Staples": {
         "symbol": "XLP",
-        "last": 88.1,
-        "pct_change": -1.28
+        "last": 87.82,
+        "pct_change": -0.32
       },
       "Industrials": {
         "symbol": "XLI",
-        "last": 167.89,
-        "pct_change": -0.73
+        "last": 165.42,
+        "pct_change": -1.47
       },
       "Utilities": {
         "symbol": "XLU",
-        "last": 43.0,
-        "pct_change": -1.35
+        "last": 42.62,
+        "pct_change": -0.9
       },
       "Materials": {
         "symbol": "XLB",
-        "last": 49.13,
-        "pct_change": -1.7
+        "last": 48.98,
+        "pct_change": -0.31
       },
       "Real Estate": {
         "symbol": "XLRE",
-        "last": 44.29,
-        "pct_change": -1.29
+        "last": 43.71,
+        "pct_change": -1.32
       },
       "Communication Services": {
         "symbol": "XLC",
-        "last": 114.5,
-        "pct_change": -1.31
+        "last": 113.82,
+        "pct_change": -0.59
       }
     }
   },
@@ -121,8 +121,8 @@
       },
       "USD/JPY": {
         "symbol": "JPY=X",
-        "last": 162.55,
-        "pct_change": -0.11
+        "last": 162.93,
+        "pct_change": 0.12
       }
     }
   },
@@ -131,65 +131,65 @@
       "effr": 4.14,
       "target_low": 4.0,
       "target_high": 4.25,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
     },
     "japan": {
       "yield": 2.765,
       "as_of": "2026-12-25",
       "prev_yield": 2.774
     },
-    "spread_10y": 2.29
+    "spread_10y": 2.44
   },
   "watchlist": {
     "holdings": {
       "Corning (持仓)": {
         "symbol": "GLW",
-        "last": 104.44,
-        "pct_change": -1.39
+        "last": 102.29,
+        "pct_change": -2.06
       }
     },
     "demand_drivers": {
       "Apple": {
         "symbol": "AAPL",
-        "last": 339.98,
-        "pct_change": -1.0
+        "last": 337.4,
+        "pct_change": -0.76
       },
       "Microsoft": {
         "symbol": "MSFT",
-        "last": 462.17,
-        "pct_change": 0.07
+        "last": 457.16,
+        "pct_change": -1.08
       },
       "Amazon": {
         "symbol": "AMZN",
-        "last": 271.84,
-        "pct_change": -0.78
+        "last": 270.24,
+        "pct_change": -0.59
       },
       "Alphabet": {
         "symbol": "GOOGL",
-        "last": 282.05,
-        "pct_change": -1.23
+        "last": 280.97,
+        "pct_change": -0.38
       },
       "Meta": {
         "symbol": "META",
-        "last": 705.19,
-        "pct_change": -2.34
+        "last": 701.32,
+        "pct_change": -0.55
       }
     },
     "peers": {
       "Lumentum": {
         "symbol": "LITE",
-        "last": 620.41,
-        "pct_change": -1.04
+        "last": 610.16,
+        "pct_change": -1.65
       },
       "Coherent": {
         "symbol": "COHR",
-        "last": 244.52,
-        "pct_change": -1.48
+        "last": 241.12,
+        "pct_change": -1.39
       },
       "Amphenol": {
         "symbol": "APH",
-        "last": 77.75,
-        "pct_change": -0.8
+        "last": 76.17,
+        "pct_change": -2.03
       },
       "AGC旭硝子(东京上市)": {
         "symbol": "5201.T",
@@ -496,86 +496,86 @@
     ],
     "MarketWatch Top Stories": [
       {
-        "title": "The unlikely driver of value stocks’ dramatic outperformance this year",
-        "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 12:48:00 GMT"
+        "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+        "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 20:00:00 GMT"
       },
       {
-        "title": "Forget the ‘death cross.’ The stock market just flashed a buy signal.",
-        "link": "https://www.marketwatch.com/story/forget-the-death-cross-the-stock-market-just-flashed-a-buy-signal-dc52bb7e?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 12:31:00 GMT"
+        "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+        "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 19:21:00 GMT"
       },
       {
-        "title": "Wall Street’s 21 ‘favorite’ stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we’ll cherish.",
-        "link": "https://www.marketwatch.com/story/wall-streets-21-favorite-stocks-for-2027-include-one-down-47-this-year-plus-a-warren-buffett-moment-well-cherish-bbbaaa14?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 12:31:00 GMT"
+        "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+        "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 18:43:00 GMT"
       },
       {
-        "title": "After a brutal year-end selloff, Wall Street sees Micron’s stock regaining its mojo in 2027",
-        "link": "https://www.marketwatch.com/story/after-a-brutal-year-end-selloff-wall-street-sees-microns-stock-regaining-its-mojo-in-2027-fee9dcd3?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 12:30:00 GMT"
+        "title": "How the stock market has been transformed heading into 2027",
+        "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 18:16:00 GMT"
       },
       {
-        "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-        "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 12:15:00 GMT"
+        "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+        "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 18:15:00 GMT"
       },
       {
-        "title": "Why Elon Musk’s $1 trillion target for SpaceX revenue in 2027 isn’t as ‘outlandish’ as it sounds",
-        "link": "https://www.marketwatch.com/story/why-elon-musks-1-trillion-target-for-spacex-revenue-in-2027-isnt-as-outlandish-as-it-sounds-5f48c2e1?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 12:00:00 GMT"
+        "title": "Internet access is an ‘essential tool for life’ — but the cost is keeping older people offline and putting them at risk",
+        "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 18:01:00 GMT"
       },
       {
-        "title": "Gucci parent CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
-        "link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 11:49:00 GMT"
+        "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+        "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 18:00:00 GMT"
       },
       {
-        "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-        "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-        "published": "Thu, 31 Dec 2026 11:40:00 GMT"
+        "title": "Want to work less but not ready to retire? Here’s how to make the shift.",
+        "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
+        "published": "Thu, 31 Dec 2026 17:57:00 GMT"
       }
     ],
     "CNBC Top News": [
       {
-        "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-        "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-        "published": "Thu, 31 Dec 2026 10:34:24 GMT"
-      },
-      {
-        "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
+        "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
         "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-        "published": "Thu, 31 Dec 2026 12:37:58 GMT"
-      },
-      {
-        "title": "Google says the Gemini hack was material. It hasn’t said why",
-        "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-        "published": "Wed, 30 Dec 2026 18:24:15 GMT"
-      },
-      {
-        "title": "Stocks making the biggest moves premarket: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
-        "link": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
-        "published": "Thu, 31 Dec 2026 12:31:34 GMT"
+        "published": "Thu, 31 Dec 2026 19:57:40 GMT"
       },
       {
         "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
         "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-        "published": "Thu, 31 Dec 2026 05:39:43 GMT"
+        "published": "Thu, 31 Dec 2026 17:03:21 GMT"
       },
       {
-        "title": "U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027?",
-        "link": "https://www.cnbc.com/2026/12/31/us-stocks-outperformed-in-2026-will-they-dominate-in-2027-.html",
-        "published": "Thu, 31 Dec 2026 11:45:01 GMT"
+        "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+        "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "published": "Thu, 31 Dec 2026 19:21:31 GMT"
       },
       {
-        "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-        "link": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html",
-        "published": "Thu, 31 Dec 2026 10:17:27 GMT"
+        "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
+        "link": "https://www.cnbc.com/2026/12/31/stocks-moving-the-most-today-live-updates.html",
+        "published": "Thu, 31 Dec 2026 18:23:08 GMT"
       },
       {
-        "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
-        "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-        "published": "Thu, 31 Dec 2026 12:00:01 GMT"
+        "title": "Energy investing outlook for 2027: Four themes to watch",
+        "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+        "published": "Thu, 31 Dec 2026 17:02:05 GMT"
+      },
+      {
+        "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+        "link": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+        "published": "Thu, 31 Dec 2026 19:05:04 GMT"
+      },
+      {
+        "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+        "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+        "published": "Thu, 31 Dec 2026 16:20:58 GMT"
+      },
+      {
+        "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+        "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+        "published": "Thu, 31 Dec 2026 17:37:44 GMT"
       }
     ]
   }
